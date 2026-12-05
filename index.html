@@ -2,88 +2,83 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AU BOUTIQUE : demandes ouvertes pour produits numériques, matériaux de construction, décoration et produits végétaux.">
-<title>AU BOUTIQUE | Les demandes sont ouvertes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AU BOUTIQUE : catalogue numérique, partenaires, tarifs et demandes de devis.">
+<title>AU BOUTIQUE | Catalogue et partenaires</title>
 <style>
-:root{--green:#123c30;--gold:#f4c75e;--cream:#f7f8f4;--ink:#202a25}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-header{background:var(--green);color:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:800;color:var(--gold)}
-nav{display:flex;gap:17px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-.hero{background:linear-gradient(120deg,#123c30,#287454);color:white;text-align:center;padding:70px 20px}
-.hero h1{font-size:clamp(30px,5vw,44px);margin-bottom:13px}
-.hero p{max-width:700px;margin:auto;font-size:17px}
-.btn{display:inline-block;background:var(--gold);color:#173629;padding:13px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:20px}
-section{padding:44px 6%}
-h2{text-align:center;margin-bottom:12px;color:var(--green);font-size:27px}
-.intro{text-align:center;color:#5b655f;max-width:720px;margin:0 auto 26px}
-.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.category,.product{background:white;padding:23px;border-radius:13px;box-shadow:0 3px 14px #0000000d;text-align:center}
-.category span,.pic{font-size:42px;display:block;margin-bottom:10px}
-.product .pic{font-size:46px;background:#eaf2ed;border-radius:10px;padding:14px}
-.product h3{margin:9px 0;color:var(--green)}
-.product p{color:#626c66;font-size:14px}
-.product a{display:block;background:var(--green);color:white;padding:11px;border-radius:7px;text-decoration:none;margin-top:15px}
-.info{background:#eaf2ed;border-radius:13px;padding:27px;text-align:center;max-width:850px;margin:auto}
-.info p{margin:8px 0}
-.note{font-size:13px;color:#6b746e;margin-top:13px;text-align:center}
-footer{background:#102c25;color:white;text-align:center;padding:26px 15px;line-height:2}
-footer a{color:var(--gold)}
-@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:54px 18px}section{padding:35px 5%}}
+:root{--green:#123c30;--green2:#205d45;--gold:#f4c75e;--cream:#f6f7f3;--ink:#202a25;--muted:#65716a;--line:#e2e8e2}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--green);color:#fff;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:800;color:var(--gold)}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(120deg,#123c30,#287454);color:white;text-align:center;padding:62px 20px}.hero h1{font-size:clamp(30px,5vw,44px);margin:0 0 12px}.hero p{max-width:760px;margin:auto;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:#173629;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:17px}
+section{padding:42px 6%}h2{text-align:center;color:var(--green);font-size:27px;margin:0 0 10px}.intro{text-align:center;color:var(--muted);max-width:800px;margin:0 auto 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}.card{background:#fff;padding:21px;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 12px #00000008}.emoji{font-size:36px}.card h3{color:var(--green);margin:7px 0}.card p{margin:7px 0;color:#56635b}.meta{font-size:14px;border-top:1px solid var(--line);margin-top:13px;padding-top:10px}.status{display:inline-block;background:#fff3d5;color:#73520a;border-radius:20px;padding:3px 9px;font-size:12px;font-weight:bold}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;padding:23px;margin:15px auto;max-width:900px}.partner h3{color:var(--green);margin-top:0}.partner a{color:#145b40;font-weight:bold}.notice{background:#fff8e8;border-left:4px solid var(--gold);padding:15px 18px;border-radius:7px;max-width:900px;margin:20px auto}
+.info{background:#eaf2ed;border-radius:13px;padding:25px;text-align:center;max-width:900px;margin:auto}.small{font-size:13px;color:var(--muted)}
+footer{background:#102c25;color:white;text-align:center;padding:25px 15px}footer a{color:var(--gold)}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}section{padding:34px 5%}.hero{padding:48px 18px}}
 </style>
 </head>
 <body>
-<header>
-<div class="logo">AU BOUTIQUE</div>
-<nav><a href="#accueil">Accueil</a><a href="#categories">Catégories</a><a href="#fonctionnement">Fonctionnement</a><a href="#contact">Contact</a></nav>
-</header>
+<header><div class="logo">AU BOUTIQUE</div><nav><a href="#accueil">Accueil</a><a href="#catalogue">Catalogue</a><a href="#partenaires">Fournisseurs</a><a href="#fonctionnement">Fonctionnement</a><a href="#contact">Contact</a></nav></header>
 <main>
 <div class="hero" id="accueil">
-<h1>AU BOUTIQUE : les demandes sont ouvertes !</h1>
-<p>Vous cherchez un produit numérique, des matériaux de construction, de la décoration ou des produits végétaux ? Contactez-nous dès maintenant. Nous vérifions l'offre, le prix et la livraison auprès de nos partenaires avant de confirmer votre commande.</p>
-<a class="btn" href="mailto:contactboutique725@gmail.com?subject=Ma%20demande%20de%20produit%20-%20AU%20BOUTIQUE">Faire une demande maintenant</a>
+<h1>Bienvenue chez AU BOUTIQUE</h1>
+<p>Une sélection de produits numériques, de décoration, de matériaux et de produits végétaux. Nous recherchons des partenaires sérieux et privilégions l'affiliation ou la commission, sans achat de stock.</p>
+<a class="btn" href="mailto:contactboutique725@gmail.com?subject=Demande%20de%20produit%20AU%20BOUTIQUE">Demander un produit</a>
 </div>
-<section id="categories">
-<h2>Nos catégories</h2>
-<p class="intro">Choisissez ce que vous recherchez. Nous vous répondrons avec les informations vérifiées disponibles.</p>
-<div class="categories">
-<div class="category"><span>💻</span><strong>Produits numériques</strong><p>E-books, formations, modèles et logiciels proposés par leurs créateurs ou partenaires autorisés.</p></div>
-<div class="category"><span>🧱</span><strong>Matériaux de construction</strong><p>Matériaux et équipements pour vos projets de construction.</p></div>
-<div class="category"><span>🪴</span><strong>Produits végétaux</strong><p>Produits d'origine végétale et articles associés, selon disponibilité.</p></div>
-<div class="category"><span>🛋️</span><strong>Décoration</strong><p>Articles et idées pour aménager et embellir vos espaces.</p></div>
+
+<section id="catalogue">
+<h2>Notre catalogue</h2>
+<p class="intro">Voici les familles d'articles recherchées par AU BOUTIQUE. Les prix fournisseurs et les commissions ne sont publiés qu'après réception d'une offre officielle et vérification des conditions du partenaire.</p>
+<div class="grid">
+<article class="card"><div class="emoji">📚</div><h3>E-books et guides PDF</h3><p>Guides pratiques, apprentissage, organisation personnelle et professionnelle, entrepreneuriat et compétences numériques.</p><div class="meta"><b>Prix fournisseur :</b> à confirmer<br><b>Prix client :</b> à confirmer<br><b>Commission AU BOUTIQUE :</b> à négocier<br><span class="status">Partenaire à confirmer</span></div></article>
+<article class="card"><div class="emoji">🎓</div><h3>Formations en ligne</h3><p>Cours vidéo et formations à distance : commerce en ligne, bureautique, marketing, création de contenu et compétences professionnelles.</p><div class="meta"><b>Prix fournisseur :</b> selon la formation<br><b>Prix client :</b> à confirmer<br><b>Commission :</b> selon le créateur<br><span class="status">Partenaire à confirmer</span></div></article>
+<article class="card"><div class="emoji">📄</div><h3>Modèles et templates</h3><p>CV, lettres, factures, tableaux de budget, plannings, modèles Canva et documents prêts à personnaliser.</p><div class="meta"><b>Prix fournisseur :</b> à confirmer<br><b>Prix client :</b> à confirmer<br><b>Commission :</b> à négocier<br><span class="status">Partenaire à confirmer</span></div></article>
+<article class="card"><div class="emoji">💻</div><h3>Logiciels et outils numériques</h3><p>Applications, outils de productivité, ressources de création et licences proposées par leurs éditeurs autorisés.</p><div class="meta"><b>Prix fournisseur :</b> selon l'éditeur<br><b>Prix client :</b> à confirmer<br><b>Commission :</b> selon le programme<br><span class="status">Partenaire à confirmer</span></div></article>
+<article class="card"><div class="emoji">🧱</div><h3>Matériaux de construction</h3><p>Matériaux, équipements et accessoires pour les projets de construction et de rénovation.</p><div class="meta"><b>Prix fournisseur :</b> devis requis<br><b>Prix client :</b> selon le devis et la livraison<br><b>Commission :</b> à négocier<br><span class="status">Fournisseur à trouver</span></div></article>
+<article class="card"><div class="emoji">🌿</div><h3>Produits végétaux</h3><p>Articles et produits d'origine végétale autorisés, avec origine, caractéristiques et conditions d'expédition clairement indiquées.</p><div class="meta"><b>Prix fournisseur :</b> devis requis<br><b>Prix client :</b> selon le produit et la livraison<br><b>Commission :</b> à négocier<br><span class="status">Fournisseur à trouver</span></div></article>
+<article class="card"><div class="emoji">🛋️</div><h3>Décoration et aménagement</h3><p>Objets décoratifs, accessoires de maison et solutions d'aménagement intérieur et extérieur.</p><div class="meta"><b>Prix fournisseur :</b> devis requis<br><b>Prix client :</b> selon le produit et la livraison<br><b>Commission :</b> à négocier<br><span class="status">Fournisseur à trouver</span></div></article>
+</div>
+<div class="notice"><b>Transparence :</b> aucun prix fournisseur, tarif client, stock ou commission n'est inventé. Les fiches passeront en « disponible » dès qu'un fournisseur aura confirmé le produit, le prix, les droits de promotion, le paiement et la livraison.</div>
+</section>
+
+<section id="partenaires">
+<h2>Plateformes et partenaires à examiner</h2>
+<p class="intro">Ces contacts sont des pistes identifiées. Une plateforme technique ou un programme d'affiliation n'est pas automatiquement le fournisseur des produits.</p>
+<div class="partner">
+<h3>1. Monetiz — boutique numérique et programme ambassadeur</h3>
+<p><b>Rôle :</b> plateforme de vente et de livraison de fichiers numériques ; elle n'est pas elle-même l'auteur ni le vendeur des produits.</p>
+<p><b>Coût annoncé :</b> ouverture gratuite, sans abonnement ; commission de plateforme de 10 % sur les ventes payantes.</p>
+<p><b>Programme ambassadeur :</b> le vendeur peut proposer une commission de 5 à 50 % à un ambassadeur accepté. Le taux dépend de chaque vendeur et doit être confirmé avant promotion.</p>
+<p><b>Retrait au Bénin :</b> MTN MoMo est indiqué parmi les moyens disponibles ; frais publiés : 2,2 % + 50 FCFA. Vérification d'identité demandée pour les retraits. Seuil de retrait annoncé : 2 500 FCFA.</p>
+<p><b>Contact :</b> <a href="mailto:support@monetiz.app">support@monetiz.app</a> · <a href="https://monetiz.app/fonctionnalites" target="_blank" rel="noopener">Tarifs et fonctionnalités</a> · <a href="https://monetiz.app/info/cgv" target="_blank" rel="noopener">Conditions générales</a> · <a href="https://monetiz.app/market" target="_blank" rel="noopener">Marketplace</a></p>
+<p class="small">À confirmer avec le support : accès au programme ambassadeur pour AU BOUTIQUE, documents nécessaires et possibilité de promouvoir des vendeurs tiers sans créer soi-même les produits.</p>
+</div>
+<div class="partner">
+<h3>2. KambaChat — affiliation de formations et e-books</h3>
+<p><b>Rôle :</b> marketplace de produits numériques créés par des vendeurs tiers ; pas de stock à acheter.</p>
+<p><b>Commission annoncée :</b> de 5 à 50 % selon le produit ; attribution par lien pendant 30 jours.</p>
+<p><b>Inscription :</b> annoncée gratuite, sans audience minimale.</p>
+<p><b>Retrait annoncé :</b> Wise, PayPal, Revolut, Redotpay ou SEPA ; minimum 50 USD / 50 EUR / 200 BRL. <b>MTN Mobile Money Bénin n'est pas indiqué</b> parmi les moyens de retrait.</p>
+<p><b>Accès :</b> <a href="https://kambachat.com/affiliate-program" target="_blank" rel="noopener">Programme d'affiliation</a> · <a href="https://market.kambachat.com" target="_blank" rel="noopener">Catalogue des produits</a></p>
+<p class="small">Piste à étudier seulement si un moyen de retrait utilisable est confirmé. Les prix et commissions sont propres à chaque fiche produit du catalogue.</p>
+</div>
+<div class="partner">
+<h3>3. Fournisseurs de matériaux, végétaux et décoration</h3>
+<p>Aucun fournisseur de ces trois familles n'est encore confirmé avec un tarif officiel, un contact commercial et un accord de commission sans stock. AU BOUTIQUE ne publiera donc pas de faux nom ni de faux prix.</p>
+<p>Pour proposer un partenariat : <a href="mailto:contactboutique725@gmail.com?subject=Proposition%20fournisseur%20AU%20BOUTIQUE">contacter AU BOUTIQUE</a>.</p>
 </div>
 </section>
-<section id="offres">
-<h2>Faire une demande</h2>
-<p class="intro">Le catalogue est en cours de vérification. Écrivez-nous : indiquez le produit que vous recherchez et le pays de livraison.</p>
-<div class="products">
-<div class="product"><div class="pic">📚</div><h3>E-books et formations</h3><p>Demandez les offres numériques disponibles.</p><a href="mailto:contactboutique725@gmail.com?subject=Demande%20produits%20numeriques&body=Bonjour%20AU%20BOUTIQUE%2C%0AJe%20recherche%20%3A%0AMon%20pays%20%3A">Demander une offre</a></div>
-<div class="product"><div class="pic">🧱</div><h3>Construction</h3><p>Demandez les références, les tarifs et la zone de livraison.</p><a href="mailto:contactboutique725@gmail.com?subject=Demande%20materiaux%20construction&body=Bonjour%20AU%20BOUTIQUE%2C%0AJe%20recherche%20%3A%0AMon%20pays%20%3A">Demander un devis</a></div>
-<div class="product"><div class="pic">🌿</div><h3>Produits végétaux</h3><p>Demandez les produits disponibles et leurs caractéristiques.</p><a href="mailto:contactboutique725@gmail.com?subject=Demande%20produits%20vegetaux&body=Bonjour%20AU%20BOUTIQUE%2C%0AJe%20recherche%20%3A%0AMon%20pays%20%3A">Voir les offres</a></div>
-<div class="product"><div class="pic">🏡</div><h3>Décoration</h3><p>Demandez les articles, les prix et les conditions d'expédition.</p><a href="mailto:contactboutique725@gmail.com?subject=Demande%20decoration&body=Bonjour%20AU%20BOUTIQUE%2C%0AJe%20recherche%20%3A%0AMon%20pays%20%3A">Découvrir les offres</a></div>
-</div>
-<p class="note">Important : aucune commande ni aucun paiement ne sont confirmés sur ce site pour le moment. Le prix, le vendeur, le paiement et la livraison seront communiqués et vérifiés avant tout achat.</p>
-</section>
+
 <section id="fonctionnement">
-<div class="info">
-<h2>Comment fonctionne AU BOUTIQUE ?</h2>
-<p>AU BOUTIQUE travaille avec des fournisseurs et créateurs partenaires.</p>
-<p>Notre objectif est de fonctionner à la commission, sans stock : le partenaire encaisse le paiement et assure la livraison ou l'accès au produit. AU BOUTIQUE reçoit une commission selon l'accord conclu avec ce partenaire.</p>
-<p>Nous ne confirmerons une offre qu'après vérification du vendeur, du prix, du paiement et de la livraison.</p>
-</div>
+<div class="info"><h2>Notre méthode de vente</h2>
+<p>AU BOUTIQUE privilégie l'affiliation ou la commission, sans achat de stock ni avance sur les produits des partenaires.</p>
+<p>Avant d'afficher une offre comme disponible, nous demandons au partenaire le prix officiel, le taux de commission, le lien de vente, les pays acceptés, les modalités de paiement, les délais et les conditions de livraison ou de téléchargement.</p>
+<p>Le paiement du client doit être traité par le vendeur ou la plateforme partenaire selon un accord confirmé. AU BOUTIQUE ne prétend pas avoir activé un paiement tant que le compte n'est pas vérifié.</p></div>
 </section>
-<section id="contact">
-<h2>Contactez AU BOUTIQUE</h2>
-<div class="info">
-<p>Pour une demande de produit ou une proposition de partenariat :</p>
-<p><strong>contactboutique725@gmail.com</strong></p>
-<a class="btn" href="mailto:contactboutique725@gmail.com?subject=Contact%20AU%20BOUTIQUE">Envoyer un email</a>
-</div>
-</section>
+<section id="contact"><h2>Contact AU BOUTIQUE</h2><div class="info"><p><b>contactboutique725@gmail.com</b></p><p>Clients, fournisseurs et créateurs peuvent nous écrire pour demander une offre ou proposer un partenariat.</p><a class="btn" href="mailto:contactboutique725@gmail.com?subject=Contact%20AU%20BOUTIQUE">Écrire à AU BOUTIQUE</a></div></section>
 </main>
-<footer><strong>AU BOUTIQUE</strong><p>Vos demandes sont les bienvenues.</p><p>© 2026 AU BOUTIQUE</p><a href="mailto:contactboutique725@gmail.com">Nous écrire</a></footer>
-</body>
-</html>
+<footer><b>AU BOUTIQUE</b><p>Un catalogue transparent, des partenaires vérifiés.</p><p>© 2026 AU BOUTIQUE · <a href="mailto:contactboutique725@gmail.com">Nous contacter</a></p></footer>
+</body></html>
